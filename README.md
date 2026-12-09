@@ -34,7 +34,7 @@ gabriel@kali:~$ cat about.txt
 | ✅ | Security, Compliance & Identity Fundamentals (SC-900 path) | Microsoft Learn |
 | ✅ | Pre Security Path (26 rooms) | TryHackMe |
 | 🔄 | Pentester Path | TryHackMe |
-| 🔄 | Cybersecurity and Cloud Fundamentals 1.0 | Fortinet Training Institute |
+| ✅ | Cybersecurity and Cloud Fundamentals 1.0 (NSE 1) | Fortinet Training Institute |
 | ✅ | Bootcamp Santander – Cibersegurança do Zero à Prática (37h) | Santander · DIO |
 
 <div align="center">
@@ -79,8 +79,8 @@ gabriel@kali:~$ cat about.txt
 + [done]   Networking fundamentals, Linux & Windows CLI basics
 + [done]   Offensive & Defensive Security intro (TryHackMe)
 + [done]   Santander Cybersecurity Bootcamp (DIO) · hands-on labs with Kali Linux
++ [done]   Fortinet Cybersecurity & Cloud Fundamentals (NSE 1)
 ! [now]    Pentester path · Web security (PortSwigger)
-! [now]    Fortinet Cybersecurity & Cloud Fundamentals
 - [next]   Privilege Escalation · Active Directory · CTFs
 ```
 
