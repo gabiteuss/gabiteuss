@@ -35,7 +35,7 @@ gabriel@kali:~$ cat about.txt
 | ✅ | Pre Security Path (26 rooms) | TryHackMe |
 | 🔄 | Pentester Path | TryHackMe |
 | 🔄 | Cybersecurity and Cloud Fundamentals 1.0 | Fortinet Training Institute |
-| 🔄 | Bootcamp "Do Zero à Cibersegurança" | Santander |
+| ✅ | Bootcamp Santander – Cibersegurança do Zero à Prática (37h) | Santander · DIO |
 
 <div align="center">
 <a href="https://tryhackme.com/p/gabrielmatheus478"><img src="https://tryhackme-badges.s3.amazonaws.com/gabrielmatheus478.png" alt="TryHackMe Badge"/></a>
@@ -66,6 +66,7 @@ gabriel@kali:~$ cat about.txt
 | Project | Description | Stack |
 |---|---|---|
 | 🚗 [**catraca-estacionamento**](https://github.com/gabiteuss/catraca-estacionamento) | Vehicle access control API (parking gate): plate lookup (mocked), entry/exit logs and relational database | Python · FastAPI · SQLAlchemy · SQLite |
+| 🤖 [**dio-agent-gabriel**](https://github.com/gabiteuss/dio-agent-gabriel) | DIO Agent specialized in cybersecurity (DIO project challenge) | AI Agent · Markdown |
 | 🛒 [**Codermarket**](https://github.com/gabiteuss/Codermarket) | Software development project applying OOP and programming concepts | Java |
 | 🏋️ [**Academia-segura**](https://github.com/gabiteuss/Academia-segura) | Academic software project | — |
 | 📚 [**projeto-estudos**](https://github.com/gabiteuss/projeto-estudos) | Exercises, experiments and study notes | Multiple |
@@ -77,6 +78,7 @@ gabriel@kali:~$ cat about.txt
 ```diff
 + [done]   Networking fundamentals, Linux & Windows CLI basics
 + [done]   Offensive & Defensive Security intro (TryHackMe)
++ [done]   Santander Cybersecurity Bootcamp (DIO) · hands-on labs with Kali Linux
 ! [now]    Pentester path · Web security (PortSwigger)
 ! [now]    Fortinet Cybersecurity & Cloud Fundamentals
 - [next]   Privilege Escalation · Active Directory · CTFs
